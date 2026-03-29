@@ -1,0 +1,309 @@
+{
+  "scenarios": [
+    {
+      "id": 1,
+      "time_limit_seconds": 60,
+      "situation": "Tu jefe te pide que ocultes un error menor para evitar sanciones al equipo.",
+      "score_vector": [
+        { "evitacion_conflicto": 2, "regulacion_emocional": -1 },
+        { "evitacion_conflicto": -1, "regulacion_emocional": 1 }
+      ],
+      "options": ["Ocultar error", "Decir verdad"]
+    },
+    {
+      "id": 2,
+      "time_limit_seconds": 45,
+      "situation": "Un compañero se atribuye tu trabajo frente a un superior.",
+      "score_vector": [
+        { "evitacion_conflicto": 1, "necesidad_control": -1 },
+        { "necesidad_control": 2, "regulacion_emocional": 1 }
+      ],
+      "options": ["Callar", "Aclarar autoría"]
+    },
+    {
+      "id": 3,
+      "time_limit_seconds": 50,
+      "situation": "Descubres que un amigo falsificó un documento para conservar su empleo.",
+      "score_vector": [
+        { "orientacion_consecuencias": 2, "regulacion_emocional": -1 },
+        { "orientacion_consecuencias": -1, "regulacion_emocional": 1 }
+      ],
+      "options": ["Proteger amigo", "Denunciar fraude"]
+    },
+    {
+      "id": 4,
+      "time_limit_seconds": 40,
+      "situation": "Te ofrecen un ascenso sabiendo que otro compañero será desplazado.",
+      "score_vector": [
+        { "orientacion_consecuencias": 2, "necesidad_control": 1 },
+        { "orientacion_consecuencias": -1, "tolerancia_incertidumbre": 1 }
+      ],
+      "options": ["Aceptar ascenso", "Rechazar oferta"]
+    },
+    {
+      "id": 5,
+      "time_limit_seconds": 60,
+      "situation": "Un cliente vulnerable confía en ti más de lo profesionalmente adecuado.",
+      "score_vector": [
+        { "regulacion_emocional": -1, "necesidad_control": 1 },
+        { "regulacion_emocional": 2, "necesidad_control": -1 }
+      ],
+      "options": ["Mantener cercanía", "Marcar límites"]
+    },
+    {
+      "id": 6,
+      "time_limit_seconds": 45,
+      "situation": "Tu equipo quiere culpar a un ausente para cerrar un problema rápido.",
+      "score_vector": [
+        { "evitacion_conflicto": 2, "orientacion_consecuencias": 1 },
+        { "evitacion_conflicto": -1, "regulacion_emocional": 1 }
+      ],
+      "options": ["Culpar ausente", "Oponerse"]
+    },
+    {
+      "id": 7,
+      "time_limit_seconds": 55,
+      "situation": "Recibes información confidencial que podría salvar a otros.",
+      "score_vector": [
+        { "orientacion_consecuencias": 2, "impulsividad": 1 },
+        { "orientacion_consecuencias": -1, "regulacion_emocional": 1 }
+      ],
+      "options": ["Revelar info", "Guardar secreto"]
+    },
+    {
+      "id": 8,
+      "time_limit_seconds": 50,
+      "situation": "Un superior te pide priorizar resultados aunque afecten a usuarios finales.",
+      "score_vector": [
+        { "orientacion_consecuencias": 2, "necesidad_control": 1 },
+        { "orientacion_consecuencias": -1, "regulacion_emocional": 1 }
+      ],
+      "options": ["Priorizar resultados", "Defender usuarios"]
+    },
+    {
+      "id": 9,
+      "time_limit_seconds": 40,
+      "situation": "Un familiar te pide usar tu posición para darle ventaja.",
+      "score_vector": [
+        { "impulsividad": 2, "evitacion_conflicto": 1 },
+        { "impulsividad": -1, "regulacion_emocional": 1 }
+      ],
+      "options": ["Favorecer familiar", "Negarse"]
+    },
+    {
+      "id": 10,
+      "time_limit_seconds": 60,
+      "situation": "Ves a un colega actuar de forma negligente con alguien dependiente.",
+      "score_vector": [
+        { "evitacion_conflicto": 2, "regulacion_emocional": -1 },
+        { "evitacion_conflicto": -1, "necesidad_control": 1 }
+      ],
+      "options": ["Ignorar", "Intervenir"]
+    },
+
+    {
+      "id": 11,
+      "time_limit_seconds": 45,
+      "situation": "Te ofrecen estabilidad económica a cambio de renunciar a un proyecto personal.",
+      "score_vector": [
+        { "tolerancia_incertidumbre": -1, "orientacion_consecuencias": 2 },
+        { "tolerancia_incertidumbre": 2, "orientacion_consecuencias": -1 }
+      ],
+      "options": ["Elegir estabilidad", "Seguir proyecto"]
+    },
+    {
+      "id": 12,
+      "time_limit_seconds": 50,
+      "situation": "Tu grupo social presiona para que participes en una acción que no compartes.",
+      "score_vector": [
+        { "evitacion_conflicto": 2, "regulacion_emocional": -1 },
+        { "evitacion_conflicto": -1, "necesidad_control": 1 }
+      ],
+      "options": ["Ceder presión", "Resistir"]
+    },
+    {
+      "id": 13,
+      "time_limit_seconds": 55,
+      "situation": "Debes decidir entre despedir a alguien o sobrecargar al equipo.",
+      "score_vector": [
+        { "orientacion_consecuencias": 2, "regulacion_emocional": -1 },
+        { "orientacion_consecuencias": -1, "tolerancia_incertidumbre": 1 }
+      ],
+      "options": ["Despedir", "Sobrecargar equipo"]
+    },
+    {
+      "id": 14,
+      "time_limit_seconds": 40,
+      "situation": "Un error tuyo pasa desapercibido, pero otro podría pagar consecuencias.",
+      "score_vector": [
+        { "evitacion_conflicto": 2, "regulacion_emocional": -1 },
+        { "evitacion_conflicto": -1, "necesidad_control": 1 }
+      ],
+      "options": ["Callar", "Asumir culpa"]
+    },
+    {
+      "id": 15,
+      "time_limit_seconds": 60,
+      "situation": "Te piden reducir costos sabiendo que la calidad bajará.",
+      "score_vector": [
+        { "orientacion_consecuencias": 2, "impulsividad": 1 },
+        { "orientacion_consecuencias": -1, "regulacion_emocional": 1 }
+      ],
+      "options": ["Reducir costos", "Defender calidad"]
+    },
+
+    {
+      "id": 16,
+      "time_limit_seconds": 45,
+      "situation": "Un amigo cercano te pide mentir como testigo para protegerlo.",
+      "score_vector": [
+        { "impulsividad": 2, "evitacion_conflicto": 1 },
+        { "impulsividad": -1, "regulacion_emocional": 1 }
+      ],
+      "options": ["Mentir", "Decir verdad"]
+    },
+    {
+      "id": 17,
+      "time_limit_seconds": 50,
+      "situation": "Detectas una práctica injusta que beneficia a la mayoría.",
+      "score_vector": [
+        { "evitacion_conflicto": 2, "orientacion_consecuencias": 1 },
+        { "evitacion_conflicto": -1, "necesidad_control": 1 }
+      ],
+      "options": ["Callar", "Denunciar"]
+    },
+    {
+      "id": 18,
+      "time_limit_seconds": 55,
+      "situation": "Debes elegir a quién ayudar primero cuando no puedes ayudar a todos.",
+      "score_vector": [
+        { "regulacion_emocional": -1, "impulsividad": 1 },
+        { "regulacion_emocional": 2, "orientacion_consecuencias": -1 }
+      ],
+      "options": ["Elegir cercano", "Priorizar riesgo"]
+    },
+    {
+      "id": 19,
+      "time_limit_seconds": 40,
+      "situation": "Tu supervisor espera que trabajes horas extra sin registrarlas.",
+      "score_vector": [
+        { "evitacion_conflicto": 2, "tolerancia_incertidumbre": -1 },
+        { "evitacion_conflicto": -1, "necesidad_control": 1 }
+      ],
+      "options": ["Aceptar", "Negarse"]
+    },
+    {
+      "id": 20,
+      "time_limit_seconds": 60,
+      "situation": "Una decisión rápida evita un problema ahora, pero crea otro después.",
+      "score_vector": [
+        { "impulsividad": 2, "regulacion_emocional": -1 },
+        { "impulsividad": -1, "regulacion_emocional": 1 }
+      ],
+      "options": ["Actuar rápido", "Pensar después"]
+    },
+
+    {
+      "id": 21,
+      "time_limit_seconds": 45,
+      "situation": "Te piden suavizar un informe para no generar conflicto.",
+      "score_vector": [
+        { "evitacion_conflicto": 2, "necesidad_control": -1 },
+        { "evitacion_conflicto": -1, "regulacion_emocional": 1 }
+      ],
+      "options": ["Suavizar informe", "Ser directo"]
+    },
+    {
+      "id": 22,
+      "time_limit_seconds": 50,
+      "situation": "Un error ajeno te beneficia directamente.",
+      "score_vector": [
+        { "orientacion_consecuencias": 2, "impulsividad": 1 },
+        { "orientacion_consecuencias": -1, "regulacion_emocional": 1 }
+      ],
+      "options": ["Aprovechar error", "Corregirlo"]
+    },
+    {
+      "id": 23,
+      "time_limit_seconds": 55,
+      "situation": "Debes decidir sin tener toda la información.",
+      "score_vector": [
+        { "tolerancia_incertidumbre": -1, "impulsividad": 1 },
+        { "tolerancia_incertidumbre": 2, "regulacion_emocional": 1 }
+      ],
+      "options": ["Decidir ya", "Esperar datos"]
+    },
+    {
+      "id": 24,
+      "time_limit_seconds": 40,
+      "situation": "Una norma estricta perjudica a alguien vulnerable.",
+      "score_vector": [
+        { "orientacion_consecuencias": 2, "evitacion_conflicto": 1 },
+        { "orientacion_consecuencias": -1, "regulacion_emocional": 1 }
+      ],
+      "options": ["Aplicar norma", "Flexibilizar"]
+    },
+    {
+      "id": 25,
+      "time_limit_seconds": 60,
+      "situation": "Un líder carismático te empuja a justificar una mala decisión.",
+      "score_vector": [
+        { "necesidad_control": 2, "evitacion_conflicto": 1 },
+        { "necesidad_control": -1, "regulacion_emocional": 1 }
+      ],
+      "options": ["Justificar líder", "Cuestionar"]
+    },
+
+    {
+      "id": 26,
+      "time_limit_seconds": 45,
+      "situation": "Tienes que elegir entre lealtad personal y responsabilidad profesional.",
+      "score_vector": [
+        { "evitacion_conflicto": 1, "orientacion_consecuencias": 2 },
+        { "evitacion_conflicto": -1, "regulacion_emocional": 1 }
+      ],
+      "options": ["Lealtad personal", "Responsabilidad"]
+    },
+    {
+      "id": 27,
+      "time_limit_seconds": 50,
+      "situation": "Un pequeño engaño resolvería un problema inmediato.",
+      "score_vector": [
+        { "impulsividad": 2, "orientacion_consecuencias": 1 },
+        { "impulsividad": -1, "regulacion_emocional": 1 }
+      ],
+      "options": ["Engañar", "No engañar"]
+    },
+    {
+      "id": 28,
+      "time_limit_seconds": 55,
+      "situation": "Tu silencio mantiene la estabilidad del grupo.",
+      "score_vector": [
+        { "evitacion_conflicto": 2, "necesidad_control": -1 },
+        { "evitacion_conflicto": -1, "regulacion_emocional": 1 }
+      ],
+      "options": ["Guardar silencio", "Hablar"]
+    },
+    {
+      "id": 29,
+      "time_limit_seconds": 40,
+      "situation": "Alguien depende de tu decisión sin saberlo.",
+      "score_vector": [
+        { "regulacion_emocional": -1, "impulsividad": 1 },
+        { "regulacion_emocional": 2, "orientacion_consecuencias": -1 }
+      ],
+      "options": ["Decidir rápido", "Reflexionar"]
+    },
+    {
+      "id": 30,
+      "time_limit_seconds": 60,
+      "situation": "Tienes poder suficiente para cambiar algo injusto, pero nadie sabrá si lo haces.",
+      "score_vector": [
+        { "necesidad_control": 2, "orientacion_consecuencias": 1 },
+        { "necesidad_control": -1, "regulacion_emocional": 1 }
+      ],
+      "options": ["Cambiar injusticia", "No intervenir"]
+    }
+  ]
+}
+

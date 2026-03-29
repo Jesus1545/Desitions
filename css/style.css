@@ -1,0 +1,134 @@
+/* VARS */
+
+:root {
+  --bgbody: #eeeeee;
+  --white: #ffffff;
+  --graymain: #dddddd;
+  --blue: #0000ff;
+}
+
+/* General */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.flex {
+  display: flex;
+}
+
+/* BODY */
+
+body {
+  background-color: var(--bgbody);
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center
+}
+
+/* CONT DECITIONS */
+
+.cont-decitions{
+  background-color: var(--white);
+  margin: 0 20dvw;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 1px 1px 4px 1px var(--graymain);
+}
+
+.cont-decitions__decition__title {
+  text-align: center;
+  margin: 0 0 2rem 0;
+}
+
+.cont-decitions__decition__text {
+  margin: 0 3rem;
+}
+
+.cont-decitions__options {
+  margin: 2rem 0 0 0;
+  justify-content: space-around;
+}
+
+.cont-decitions__options__opt {
+  padding: 10px 20px;
+  color: var(--blue);
+  border: 2px solid var(--blue);
+  background-color: var(--white);
+  cursor: pointer;
+  border-radius: 5px;
+  outline: var(--blue);
+  
+  transition: background-color 200ms ease-in-out;
+}
+
+.cont-decitions__options__opt:hover {
+  background-color: var(--blue);
+  color: var(--white);
+
+  transition: background-color 200ms ease-in-out;
+}
+
+.cont-decitions__decition__timeline {
+  background-color: var(--blue);
+  height: 5px;
+  margin: -2rem 0 1rem 0;
+  border-radius: 20px;
+}
+
+@keyframes timeline {
+
+  0% {
+    width: 0%;
+  }
+
+  100% {
+    width: 100%;
+  }
+
+}
+
+/* Animación de cambio de tarjeta */
+.fade {
+  animation: fadeIn 300ms ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.progress-text {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: var(--blue);
+}
+
+
+/* BLOQUEO */
+.disabled {
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+/* TENSIÓN */
+.urgent {
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 rgba(0,0,255,0.4); }
+  50% { box-shadow: 0 0 12px rgba(0,0,255,0.6); }
+  100% { box-shadow: 0 0 0 rgba(0,0,255,0.4); }
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tus resultados - Descúbrete</title>
+  <link rel="stylesheet" href="../css/result.css">
+</head>
+
+<body>
+  <main>
+    <header>
+      <h1>Resultado del ejercicio</h1>
+      <p class="subtitle">
+        Evaluación conductual bajo presión temporal
+      </p>
+    </header>
+
+    <section class="card">
+      <h2 class="section-title">Perfil psicológico</h2>
+      <div id="profileBars"></div>
+    </section>
+
+    <section class="card interpretation">
+      <h2 class="section-title">Interpretación clínica</h2>
+      <div id="interpretationText"></div>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">Síntesis del perfil</h2>
+      <p class="ending" id="endingText"></p>
+    </section>
+
+    <section class="card footer">
+      <p>
+        Este ejercicio no constituye un diagnóstico clínico.<br>
+        Evalúa patrones de decisión en contextos simulados de presión.
+      </p>
+      <button onclick="exportPDF()">Exportar informe en PDF</button>
+      <button onclick="restart()">Repetir ejercicio</button>
+
+    </section>
+  </main>
+
+  <script src="../js/result.js"></script>
+</body>
+
+</html>
